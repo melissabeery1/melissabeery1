@@ -6,7 +6,7 @@ Most of my code lives in private repos. Here's what's live.
 
 ## Tools
 
-**[Call Sheet](https://callsheetbymelissabeery.netlify.app/?from=github)** ranks 79 AI image and video models for a specific creative job, with a reason for each and a prompt written in that model's house style. Free, no account.
+**[Call Sheet](https://callsheetbymelissabeery.netlify.app/?from=github)** ranks 100+ AI image and video models for a specific creative job, with a reason for each and a prompt written in that model's house style. Free, no account.
 
 **[Prompt Sheet](https://promptsheetbymelissabeery.netlify.app/?from=github)** keeps the prompts you write and the ones you find online. It reads screenshots and turns the parts of a prompt you'd swap into blanks. Free, no account.
 
